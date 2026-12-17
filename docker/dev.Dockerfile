@@ -1,4 +1,4 @@
-FROM node:25.9.0-trixie AS base
+FROM node:26.15.0-trixie@sha256:dbb2466ce9312874d6fb2e7424c0b85a11ba3da17d1c322d0760c78c47d031ff AS base
 
 RUN npm install -g pnpm@11.23.0
 
